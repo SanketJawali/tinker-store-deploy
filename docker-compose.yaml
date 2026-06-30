@@ -1,0 +1,15 @@
+services:
+  proxy:
+    build:
+      context: .
+      dockerfile: nginx/Dockerfile
+    ports:
+      - "80:80"
+  api:
+    build: ./api
+    expose:
+        - "8000"
+    env_file:
+      - ./api/.env.docker
+  redis:
+    image: redis
