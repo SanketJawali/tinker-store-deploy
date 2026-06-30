@@ -10,8 +10,8 @@ The application source code is maintained in separate repositories.
 
 | Repository   | Description                 |
 | ------------ | --------------------------- |
-| **Frontend** | `https://github.com/SanketJawali/tinker-store-frontend` |
-| **API**      | `https://github.com/SanketJawali/tinker-store-api`      |
+| **Frontend** | [https://github.com/SanketJawali/tinker-store-frontend](https://github.com/SanketJawali/tinker-store-frontend) |
+| **API**      | [https://github.com/SanketJawali/tinker-store-api](https://github.com/SanketJawali/tinker-store-api)      |
 
 ---
 
